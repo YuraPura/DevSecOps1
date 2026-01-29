@@ -1,5 +1,3 @@
-Вот полный текст в одном блоке Markdown:
-
 ```markdown
 # 🧮 Java Console Calculator
 
