@@ -8,7 +8,7 @@ public class Main {
         Scanner scan = new Scanner(System.in);
 
         while (true) {
-            System.out.println("Введите операцию (+, -, *, /), 's' для истории или 'q' чтоб выйти");
+            System.out.println("Введите операцию (+, -, *, /), 's' для истории или 'q' чтоб ливнуть");
             System.out.print("--> ");
             String operator = scan.nextLine();
 
